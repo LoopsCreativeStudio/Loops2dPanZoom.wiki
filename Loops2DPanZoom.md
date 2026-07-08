@@ -13,7 +13,7 @@ Loops 2D Pan/Zoom lets you offset and zoom the viewport to inspect detail, the w
 1. Copy the Loops2DPanZoom/ folder into YourProject/Plugins/.
 1. In Unreal, go to Edit > Plugins and make sure « Loops 2D Pan/Zoom » is enabled.
 
-<img width="1233" height="169" alt="image" src="https://github.com/user-attachments/assets/c4a9acff-c96e-4247-9e0b-36262388b09c" />
+<img width="616" height="84" alt="image" src="https://github.com/user-attachments/assets/c4a9acff-c96e-4247-9e0b-36262388b09c" />
 
 ## USAGE
 
