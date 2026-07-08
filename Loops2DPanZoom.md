@@ -2,20 +2,20 @@
 
 Maya-style 2D Pan/Zoom for the Unreal editor viewport.
 
-# OVERVIEW
+## OVERVIEW
 
 Loops 2D Pan/Zoom lets you offset and zoom the viewport to inspect detail, the way Maya’s « 2D Pan/Zoom » does, but unlike Maya, it isn’t a screen-space image offset. It drives the viewport’s real camera (rotation + FOV in perspective, translation + ortho zoom in orthographic), so selection, the transform gizmo, and Control Rig controls all stay in sync with what’s on screen.
 
 <img width="1028" height="576" alt="image" src="https://github.com/user-attachments/assets/32d4e07d-3733-4343-a516-0d91138052a5" />
 
-# INSTALLATION
+## INSTALLATION
 
 1. Copy the Loops2DPanZoom/ folder into YourProject/Plugins/.
 1. In Unreal, go to Edit > Plugins and make sure « Loops 2D Pan/Zoom » is enabled.
 
 <img width="1233" height="169" alt="image" src="https://github.com/user-attachments/assets/c4a9acff-c96e-4247-9e0b-36262388b09c" />
 
-# USAGE
+## USAGE
 
 ### Toggle
 
@@ -53,7 +53,7 @@ Requirement: the viewport’s « Allow Cinematic Control » option (View Options
 A minimap-style rectangle: an outer frame for the original framing, and an inner one showing where the current crop sits within it.
 The crop rectangle is a visual aid, not a precise measurement: it approximates the offset from FOV/ortho zoom and doesn’t account for aspect ratio.
 
-### LIMITATIONS
+## LIMITATIONS
 
 * Not mathematically identical to Maya: zooming via FOV changes perspective compression, and panning via rotation introduces slight edge distortion at large angles. Barely noticeable for moderate use.
 * Past Unreal’s FOV floor (5), zoom switches to dollying the camera forward instead of narrowing the FOV further, trading pure parallax-free zoom for extra range.
