@@ -4,7 +4,7 @@ Maya-style 2D Pan/Zoom for the Unreal editor viewport.
 
 ## OVERVIEW
 
-Loops 2D Pan/Zoom lets you offset and zoom the viewport to inspect detail, the way Maya’s « 2D Pan/Zoom » does, but unlike Maya, it isn’t a screen-space image offset. It drives the viewport’s real camera (rotation + FOV in perspective, translation + ortho zoom in orthographic), so selection, the transform gizmo, and Control Rig controls all stay in sync with what’s on screen.
+Loops2DPanZoom drives the viewport's camera non-destructively to pan/zoom in place, similar to Maya's 2D Pan/Zoom, keeping selection, gizmos, and Control Rig in sync (at the cost of slight perspective distortion at large values). It can also auto-lock the camera onto the selected Control Rig control and follow sequencer camera cuts.
 
 <img width="1028" height="576" alt="image" src="https://github.com/user-attachments/assets/32d4e07d-3733-4343-a516-0d91138052a5" />
 
@@ -30,7 +30,8 @@ Alt + Middle-Mouse | Pan (tilts the camera in place)
 Alt + Right-Mouse | Zoom (drag right to zoom in)
 Numpad 4/6/8/2 | Pan left / right / up / down, one step at a time
 Numpad + / Numpad - | Zoom in / out, one step at a time
-Numpad * | Toggle zoom + pan between their current values and 100% / centered
+Numpad * | Toggle zoom + pan between their current values and 100%
+Numpad . | Lock & Follow the camera to the selected Control Rig control
 
 All shortcuts work regardless of the active editor mode (Select, Landscape, Rig Editing, etc.), and pan/zoom state is stored independently per viewport, so one panel can stay zoomed in while another shows the normal view.
 
@@ -39,6 +40,10 @@ All shortcuts work regardless of the active editor mode (Select, Landscape, Rig 
 ### Live Camera-Cut Following
 
 While enabled, pan/zoom continuously follows whichever camera Sequencer’s Camera Cuts track is currently showing. If you scrub to a different shot, or the shot’s camera moves, the base view updates on its own; the pan/zoom offset simply stays layered on top of it.
+
+### Lock & Follow the camera to the selected Control Rig control
+
+<img width="1028" height="576" alt="Loops2DPanZoom_006" src="https://github.com/user-attachments/assets/cc7773ae-9563-49a3-b91b-ec3e1c8b68d5" />
 
 * Updates on every playhead move and every camera-cut change, not just once at activation.
 * Keeps working even while the viewport is locked to Camera Cuts.
