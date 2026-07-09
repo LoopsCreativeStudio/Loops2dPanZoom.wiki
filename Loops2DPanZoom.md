@@ -6,7 +6,7 @@ Maya-style 2D Pan/Zoom for the Unreal editor viewport.
 
 Loops2DPanZoom drives the viewport's camera non-destructively to pan/zoom in place, similar to Maya's 2D Pan/Zoom, keeping selection, gizmos, and Control Rig in sync (at the cost of slight perspective distortion at large values). It can also auto-lock the camera onto the selected Control Rig control and follow sequencer camera cuts.
 
-<img width="1028" height="576" alt="image" src="https://github.com/user-attachments/assets/32d4e07d-3733-4343-a516-0d91138052a5" />
+<img width="514" height="288" alt="image" src="https://github.com/user-attachments/assets/32d4e07d-3733-4343-a516-0d91138052a5" />
 
 ## INSTALLATION
 
@@ -35,7 +35,7 @@ Numpad . | Lock & Follow the camera to the selected Control Rig control
 
 All shortcuts work regardless of the active editor mode (Select, Landscape, Rig Editing, etc.), and pan/zoom state is stored independently per viewport, so one panel can stay zoomed in while another shows the normal view.
 
-<img width="1028" height="576" alt="image" src="https://github.com/user-attachments/assets/6994027f-5ca0-4760-841a-05fbdf3ed021" />
+<img width="514" height="288" alt="image" src="https://github.com/user-attachments/assets/6994027f-5ca0-4760-841a-05fbdf3ed021" />
 
 ### Live Camera-Cut Following
 
