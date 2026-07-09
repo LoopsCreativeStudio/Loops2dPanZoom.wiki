@@ -43,7 +43,7 @@ While enabled, pan/zoom continuously follows whichever camera Sequencer’s Came
 
 ### Lock & Follow the camera to the selected Control Rig control
 
-<img width="1028" height="576" alt="Loops2DPanZoom_006" src="https://github.com/user-attachments/assets/cc7773ae-9563-49a3-b91b-ec3e1c8b68d5" />
+<img width="514" height="288" alt="Loops2DPanZoom_006" src="https://github.com/user-attachments/assets/cc7773ae-9563-49a3-b91b-ec3e1c8b68d5" />
 
 * Updates on every playhead move and every camera-cut change, not just once at activation.
 * Keeps working even while the viewport is locked to Camera Cuts.
