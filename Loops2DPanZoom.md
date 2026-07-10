@@ -41,15 +41,16 @@ All shortcuts work regardless of the active editor mode (Select, Landscape, Rig 
 
 While enabled, pan/zoom continuously follows whichever camera Sequencer’s Camera Cuts track is currently showing. If you scrub to a different shot, or the shot’s camera moves, the base view updates on its own; the pan/zoom offset simply stays layered on top of it.
 
-### Lock & Follow the camera to the selected Control Rig control
-
-<img width="514" height="288" alt="Loops2DPanZoom_006" src="https://github.com/user-attachments/assets/cc7773ae-9563-49a3-b91b-ec3e1c8b68d5" />
-
 * Updates on every playhead move and every camera-cut change, not just once at activation.
 * Keeps working even while the viewport is locked to Camera Cuts.
 * Falls back to the viewport’s own camera when no Sequencer camera cut is active.
 
 Requirement: the viewport’s « Allow Cinematic Control » option (View Options menu, in the viewport toolbar) must be unchecked for 2D Pan/Zoom to actually drive the camera.
+
+### Lock & Follow the camera to the selected Control Rig control
+
+<img width="514" height="288" alt="Loops2DPanZoom_006" src="https://github.com/user-attachments/assets/cc7773ae-9563-49a3-b91b-ec3e1c8b68d5" />
+
 
 ### On-Screen HUD
 
