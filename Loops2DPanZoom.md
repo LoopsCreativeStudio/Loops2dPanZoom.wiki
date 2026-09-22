@@ -2,7 +2,7 @@
 
 Maya-style 2D Pan/Zoom for the Unreal editor viewport.
 
-# VERSION 1.8.0
+## VERSION 1.8.0
 
 ## OVERVIEW
 
