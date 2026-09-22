@@ -2,6 +2,8 @@
 
 Maya-style 2D Pan/Zoom for the Unreal editor viewport.
 
+# VERSION 1.8.0
+
 ## OVERVIEW
 
 Loops2DPanZoom drives the viewport's camera non-destructively to pan/zoom in place, similar to Maya's 2D Pan/Zoom, keeping selection, gizmos, and Control Rig in sync (at the cost of slight perspective distortion at large values). It can also auto-lock the camera onto the selected Control Rig control and follow sequencer camera cuts.
