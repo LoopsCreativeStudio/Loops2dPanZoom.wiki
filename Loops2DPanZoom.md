@@ -15,6 +15,17 @@ Loops2DPanZoom drives the viewport's camera non-destructively to pan/zoom in pla
 
 <img width="616" height="84" alt="image" src="https://github.com/user-attachments/assets/c4a9acff-c96e-4247-9e0b-36262388b09c" />
 
+## Shortcut preferences
+
+In **Editor Preferences > Keyboard Shortcuts > Loops 2D Pan/Zoom**, customize hotkeys for toggling
+and resetting pan and zoom. Defaults to either `\` or `/`. Every other shortcut listed below,
+the numpad pan and zoom steps, the 100% toggle and the Control Rig lock is rebindable in the same
+place.
+
+**Editor Preferences > Plugins > Loops 2D Pan/Zoom > Animation Mode Only** is
+on by default. Outside Animation Mode these shortcuts pass through to Unreal,
+including its backslash preview mesh and Shift+backslash cycle commands.
+
 ## USAGE
 
 ### Toggle
@@ -23,11 +34,11 @@ Click the 2D Pan/Zoom button in the viewport toolbar, or press /. The toolbar bu
 
 ### Shortcuts
 
-/ | Toggle 2D Pan/Zoom on the active viewport
+\ | Toggle 2D Pan/Zoom on the active viewport
 -- | --
-Shift + / | Reset to 100% zoom, no pan
-Alt + Middle-Mouse | Pan (tilts the camera in place)
-Alt + Right-Mouse | Zoom (drag right to zoom in)
+Shift + \ | Reset to 100% zoom, no pan
+\ + Middle-Mouse | Pan (tilts the camera in place)
+\ + Right-Mouse | Zoom (drag right to zoom in)
 Numpad 4/6/8/2 | Pan left / right / up / down, one step at a time
 Numpad + / Numpad - | Zoom in / out, one step at a time
 Numpad * | Toggle zoom + pan between their current values and 100%
@@ -35,17 +46,18 @@ Numpad . | Lock & Follow the camera to the selected Control Rig control
 
 All shortcuts work regardless of the active editor mode (Select, Landscape, Rig Editing, etc.), and pan/zoom state is stored independently per viewport, so one panel can stay zoomed in while another shows the normal view.
 
+Holding `\` and dragging enables 2D Pan/Zoom automatically; tapping `\`
+(without using the mouse) toggles between the original and adjusted view.
+`Alt` + mouse is left to normal Unreal navigation.
+
 <img width="514" height="288" alt="image" src="https://github.com/user-attachments/assets/6994027f-5ca0-4760-841a-05fbdf3ed021" />
 
 ### Live Camera-Cut Following
 
-While enabled, pan/zoom continuously follows whichever camera Sequencer’s Camera Cuts track is currently showing. If you scrub to a different shot, or the shot’s camera moves, the base view updates on its own; the pan/zoom offset simply stays layered on top of it.
-
-* Updates on every playhead move and every camera-cut change, not just once at activation.
-* Keeps working even while the viewport is locked to Camera Cuts.
-* Falls back to the viewport’s own camera when no Sequencer camera cut is active.
-
-Requirement: the viewport’s « Allow Cinematic Control » option (View Options menu, in the viewport toolbar) must be unchecked for 2D Pan/Zoom to actually drive the camera.
+Pan/zoom also **follows Sequencer's live camera cut**: if the shot changes or
+the camera moves while pan/zoom is enabled, the base view updates
+continuously and the offset stays layered on top, including while the
+viewport is locked to Camera Cuts.
 
 ### Lock & Follow the camera to the selected Control Rig control
 
@@ -63,4 +75,3 @@ The crop rectangle is a visual aid, not a precise measurement: it approximates t
 
 * Not mathematically identical to Maya: zooming via FOV changes perspective compression, and panning via rotation introduces slight edge distortion at large angles. Barely noticeable for moderate use.
 * Past Unreal’s FOV floor (5), zoom switches to dollying the camera forward instead of narrowing the FOV further, trading pure parallax-free zoom for extra range.
-* Manual camera navigation (WASD, orbit) while pan/zoom is active doesn’t update the base view: disable and re-enable to recapture it from the current position.
